@@ -1,0 +1,8 @@
+# python-google-scraper — dependencies
+# Install: pip install -r requirements.txt
+
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Optional — faster HTML parsing
+# lxml>=5.0.0
